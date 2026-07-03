@@ -1,0 +1,32 @@
+booking_id,customer_name,pet_name,service_category,amount,status,booking_date
+1001,Sarah Thompson,Biscuit,Boarding,$65.00,Completed,2026-01-05
+1002,Sarah Thompson ,Whiskers,Home Visit,$25.00,completed,12/01/2026
+1003,James Nguyen,Rocky,Dog Walking,$22.00,Completed,2026-01-15
+1004,Emily Davies,Luna,Home Visit, ,COMPLETED,20/01/2026
+1005,Wei Zhang,Coco,Dog Walking,$35.00,Completed,"Feb 2, 2026"
+1006,Olivia Brown,Milo,Home Visit,$25.00,completed ,2026-02-05
+1007,Daniel Kim,Bella,Boarding,$180.00,Completed,2026-02-10
+1002,Sarah Thompson,Whiskers,Home Visit,$25.00,Completed,12/01/2026
+1008,James Nguyen,Rocky,Boarding,$65.00,Completed,2026-02-14
+1009,Hannah Patel,Zeus,Grooming,$75.00,completed,2026-02-18
+1010,Sarah Thompson,Biscuit,Dog Walking,,Completed,2026-02-20
+1011,Michael Wilson,Peanut,Dog Walking,$22.00,Completed,2026-02-22
+1012,Emily Davies,Luna,Boarding,$65.00,Completed,"Mar 1, 2026"
+1013,Wei Zhang,Coco,Home Visit,$25.00,Completed,2026-03-05
+1014,Olivia Brown,Milo,Grooming,$45.00,completed,2026-03-08
+1015,Daniel Kim,Bella,Dog Walking,$35.00,Completed,2026-03-10
+1016,James Nguyen ,Rocky,Boarding,$180.00,Completed,14/03/2026
+1017,Sarah Thompson,Whiskers,Home Visit,$40.00,Completed,2026-03-18
+1018,Hannah Patel,Zeus,Dog Walking,$22.00,Cancelled,2026-03-20
+1019,Michael Wilson,Peanut,Boarding,$65.00,Completed,22/03/2026
+1020,Emily Davies,Luna,Dog Walking,$22.00,Completed,2026-04-01
+1021,Wei Zhang,Coco,Home Visit,$40.00,Completed,2026-04-03
+1022,Olivia Brown,Milo,Boarding,$65.00,Completed,"Apr 6, 2026"
+1023,Daniel Kim,Bella,Grooming,$75.00,Completed,2026-04-09
+1024,Sarah Thompson,Biscuit,Boarding,$180.00,Completed,2026-04-12
+1025,James Nguyen,Rocky,Dog Walking,$35.00,Completed,18/04/2026
+1026,Hannah Patel,Zeus,Home Visit,$25.00,Completed,2026-04-20
+1027,Michael Wilson,Peanut,Grooming,,Completed,2026-04-22
+1028,Emily Davies,Luna,Boarding,$65.00,Confirmed,2026-05-01
+1029,Wei Zhang,Coco,Home Visit,$25.00,Confirmed,2026-05-04
+1030,Daniel Kim,Bella,Boarding,$180.00,Pending,10/05/2026

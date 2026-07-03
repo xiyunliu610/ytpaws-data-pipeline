@@ -1,0 +1,31 @@
+booking_id,customer_name,pet_name,service_category,amount,status,booking_date,month,is_paid_status
+1001,Sarah Thompson,Biscuit,Boarding,65.0,Completed,2026-01-05,2026-01,True
+1002,Sarah Thompson,Whiskers,Home Visit,25.0,Completed,2026-01-12,2026-01,True
+1003,James Nguyen,Rocky,Dog Walking,22.0,Completed,2026-01-15,2026-01,True
+1004,Emily Davies,Luna,Home Visit,25.0,Completed,2026-01-20,2026-01,True
+1005,Wei Zhang,Coco,Dog Walking,35.0,Completed,2026-02-02,2026-02,True
+1006,Olivia Brown,Milo,Home Visit,25.0,Completed,2026-02-05,2026-02,True
+1007,Daniel Kim,Bella,Boarding,180.0,Completed,2026-02-10,2026-02,True
+1008,James Nguyen,Rocky,Boarding,65.0,Completed,2026-02-14,2026-02,True
+1009,Hannah Patel,Zeus,Grooming,75.0,Completed,2026-02-18,2026-02,True
+1010,Sarah Thompson,Biscuit,Dog Walking,22.0,Completed,2026-02-20,2026-02,True
+1011,Michael Wilson,Peanut,Dog Walking,22.0,Completed,2026-02-22,2026-02,True
+1012,Emily Davies,Luna,Boarding,65.0,Completed,2026-03-01,2026-03,True
+1013,Wei Zhang,Coco,Home Visit,25.0,Completed,2026-03-05,2026-03,True
+1014,Olivia Brown,Milo,Grooming,45.0,Completed,2026-03-08,2026-03,True
+1015,Daniel Kim,Bella,Dog Walking,35.0,Completed,2026-03-10,2026-03,True
+1016,James Nguyen,Rocky,Boarding,180.0,Completed,2026-03-14,2026-03,True
+1017,Sarah Thompson,Whiskers,Home Visit,40.0,Completed,2026-03-18,2026-03,True
+1018,Hannah Patel,Zeus,Dog Walking,22.0,Cancelled,2026-03-20,2026-03,False
+1019,Michael Wilson,Peanut,Boarding,65.0,Completed,2026-03-22,2026-03,True
+1020,Emily Davies,Luna,Dog Walking,22.0,Completed,2026-04-01,2026-04,True
+1021,Wei Zhang,Coco,Home Visit,40.0,Completed,2026-04-03,2026-04,True
+1022,Olivia Brown,Milo,Boarding,65.0,Completed,2026-04-06,2026-04,True
+1023,Daniel Kim,Bella,Grooming,75.0,Completed,2026-04-09,2026-04,True
+1024,Sarah Thompson,Biscuit,Boarding,180.0,Completed,2026-04-12,2026-04,True
+1025,James Nguyen,Rocky,Dog Walking,35.0,Completed,2026-04-18,2026-04,True
+1026,Hannah Patel,Zeus,Home Visit,25.0,Completed,2026-04-20,2026-04,True
+1027,Michael Wilson,Peanut,Grooming,75.0,Completed,2026-04-22,2026-04,True
+1028,Emily Davies,Luna,Boarding,65.0,Confirmed,2026-05-01,2026-05,True
+1029,Wei Zhang,Coco,Home Visit,25.0,Confirmed,2026-05-04,2026-05,True
+1030,Daniel Kim,Bella,Boarding,180.0,Pending,2026-05-10,2026-05,False

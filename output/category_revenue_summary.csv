@@ -1,0 +1,5 @@
+service_category,num_bookings,total_revenue,avg_revenue
+Boarding,8,865.0,108.12
+Grooming,4,270.0,67.5
+Home Visit,7,205.0,29.29
+Dog Walking,7,193.0,27.57
